@@ -5,6 +5,7 @@
 * Main Activity
 * Main Fragments(Main, Ask, Help)
 - [ ] Get at least 5 components.
+- [ ] Survey presentation 
 
 ## Done:
 - [x] Create Logo files ( Date: )
